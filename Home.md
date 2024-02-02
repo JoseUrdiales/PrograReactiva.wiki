@@ -21,5 +21,7 @@ Los mensajes asíncronos en la programación reactiva permiten una comunicación
 
 Si bien el Manifiesto Reactivo y los principios de la programación reactiva ofrecen numerosas ventajas en términos de resiliencia, escalabilidad y responsividad, también pueden presentar desafíos en términos de complejidad, curva de aprendizaje y requisitos de infraestructura.
 
+***
+
 
 ### PATRÓN OBSERVER.
