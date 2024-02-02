@@ -6,9 +6,11 @@ La programación reactiva es un paradigma enfocado en el trabajo con flujos de d
 Se puede utilizar en una variedad de aplicaciones y casos de uso, incluyendo aplicaciones web en tiempo real, sistemas de streaming de datos, interfaces de usuario interactivas, y más. Su concepción y evolución ha ido ligada a la publicación del [Manifiesto Reactivo](http://www.reactivemanifesto.org/).
 ***
 ## MANIFIESTO REACTIVO.
+
 ### **¿Que es?**
 
 El Manifiesto Reactivo es un documento que establece los principios fundamentales y los valores centrales que guían el diseño de sistemas reactivos.
+
 ### **Principios de los sistemas reactivos:**
 
 * **Responsivos:** El sistema responde a tiempo en la medida de lo posible, responsividad significa que los problemas pueden ser detectados rápidamente y tratados efectivamente.
