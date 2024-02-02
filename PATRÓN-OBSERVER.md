@@ -1,6 +1,6 @@
 ![utpl](https://github.com/JoseUrdiales/PrograReactiva/assets/49536509/2afdbb2b-6b3b-4c13-8a7f-b3530ea22e1f)
 
-# **Roles principales del patrón observer.**
+# **¿Que es?**
 El patrón observer permite observar los cambios producidos por un objeto, de esta forma, cada cambio que afecte el estado del objeto observado lanzará una notificación a los observadores.
 
 # **Roles principales del patrón observer.**
