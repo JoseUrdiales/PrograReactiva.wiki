@@ -9,7 +9,7 @@ Se puede utilizar en una variedad de aplicaciones y casos de uso, incluyendo apl
 
 
 ### MANIFIESTO REACTIVO.
-### **¿Que es?**
+> ### **¿Que es?**
 
 El Manifiesto Reactivo es un documento que establece los principios fundamentales y los valores centrales que guían el diseño de sistemas reactivos.
 ### **Principios de los sistemas reactivos** 
